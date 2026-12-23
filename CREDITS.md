@@ -1,0 +1,480 @@
+# Picture credits
+
+All pictures belong to their artists and publishers. They are bundled for your own private play. Please do not post this folder publicly.
+
+- *Sword Art Online* and *Progressive* by Reki Kawahara, illustrated by abec (Kadokawa / Dengeki Bunko, English edition Yen Press). *Gun Gale Online* by Keiichi Sigsawa, illustrated by Kouhaku Kuroboshi. *Clover's Regret* by Soitiro Watase, illustrated by Ginta. Anime by A-1 Pictures and Studio 3Hz. Games by Bandai Namco. Manga by their own artists.
+- Portraits, monsters and most places are crops of files hosted on swordartonline.fandom.com.
+- All eight maps, the tower of Aincrad included, and the scenes listed at the end were made for this extension.
+- The notes were written for the world card. They draw on the novels and on swordartonline.fandom.com, whose text is CC BY-SA 3.0.
+
+## Characters
+
+- kirito_0.webp: Kirito's Initial Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Kirito%27s_Initial_Avatar_Full_Body.png
+- kirito_1.webp: Kirito Full Body.png · https://swordartonline.fandom.com/wiki/File:Kirito_Full_Body.png
+- kirito_2.webp: Kirito SAO.png · https://swordartonline.fandom.com/wiki/File:Kirito_SAO.png
+- kirito_3.webp: Kirito ALO Avatar.png · https://swordartonline.fandom.com/wiki/File:Kirito_ALO_Avatar.png
+- kirito_4.webp: Kirito's New ALO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Kirito%27s_New_ALO_Avatar_Full_Body.png
+- kirito_5.webp: Kirito ALO.png · https://swordartonline.fandom.com/wiki/File:Kirito_ALO.png
+- kirito_6.webp: Kirito's GGO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Kirito%27s_GGO_Avatar_Full_Body.png
+- kirito_7.webp: Ordinal Scale Kirito.png · https://swordartonline.fandom.com/wiki/File:Ordinal_Scale_Kirito.png
+- kirito_8.webp: Kirito UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Kirito_UW_Full_Body.png
+- kirito_9.webp: Kirito Valet UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Kirito_Valet_UW_Full_Body.png
+- kirito_10.webp: Kirito Elite Disciple UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Kirito_Elite_Disciple_UW_Full_Body.png
+- kirito_11.webp: Comatose Kirito UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Comatose_Kirito_UW_Full_Body.png
+- kirito_12.webp: Kirito UR.png · https://swordartonline.fandom.com/wiki/File:Kirito_UR.png
+- kirito_13.webp: Kazuto.png · https://swordartonline.fandom.com/wiki/File:Kazuto.png
+- asuna_0.webp: Asuna's full appearance during her fight against a kobold on a Progressive manga volume 1 coloured illustration.png · https://swordartonline.fandom.com/wiki/File:Asuna%27s_full_appearance_during_her_fight_against_a_kobold_on_a_Progressive_manga_volume_1_coloured_illustration.png
+- asuna_1.webp: Asuna's SAO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Asuna%27s_SAO_Avatar_Full_Body.png
+- asuna_2.webp: Asuna SAO.png · https://swordartonline.fandom.com/wiki/File:Asuna_SAO.png
+- asuna_3.webp: Asuna's Undine Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Asuna%27s_Undine_Avatar_Full_Body.png
+- asuna_4.webp: Undine Asuna.png · https://swordartonline.fandom.com/wiki/File:Undine_Asuna.png
+- asuna_5.webp: Ordinal Scale Asuna.png · https://swordartonline.fandom.com/wiki/File:Ordinal_Scale_Asuna.png
+- asuna_6.webp: Asuna Stacia UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Asuna_Stacia_UW_Full_Body.png
+- asuna_7.webp: Asuna UR.png · https://swordartonline.fandom.com/wiki/File:Asuna_UR.png
+- asuna_8.webp: Asuna with Yui Biprobe.png · https://swordartonline.fandom.com/wiki/File:Asuna_with_Yui_Biprobe.png
+- asuna_9.webp: Yuuki Asuna UW Real Life Appearance Full Body.png · https://swordartonline.fandom.com/wiki/File:Yuuki_Asuna_UW_Real_Life_Appearance_Full_Body.png
+- yui_0.webp: OS Production Book Yui SAO Design and Facial.png · https://swordartonline.fandom.com/wiki/File:OS_Production_Book_Yui_SAO_Design_and_Facial.png
+- yui_1.webp: Yui.png · https://swordartonline.fandom.com/wiki/File:Yui.png
+- yui_2.webp: Yui's ALO Pixie Form Full Body.png · https://swordartonline.fandom.com/wiki/File:Yui%27s_ALO_Pixie_Form_Full_Body.png
+- yui_3.webp: Yui pixie.png · https://swordartonline.fandom.com/wiki/File:Yui_pixie.png
+- leafa_0.webp: Leafa's ALO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Leafa%27s_ALO_Avatar_Full_Body.png
+- leafa_1.webp: Leafa.png · https://swordartonline.fandom.com/wiki/File:Leafa.png
+- leafa_2.webp: Leafa Terraria UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Leafa_Terraria_UW_Full_Body.png
+- leafa_3.webp: Kirigaya Suguha Real Life Appearance Full Body.png · https://swordartonline.fandom.com/wiki/File:Kirigaya_Suguha_Real_Life_Appearance_Full_Body.png
+- leafa_4.webp: Suguha.png · https://swordartonline.fandom.com/wiki/File:Suguha.png
+- sinon_0.webp: Sinon's GGO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Sinon%27s_GGO_Avatar_Full_Body.png
+- sinon_1.webp: Sinon GGO.png · https://swordartonline.fandom.com/wiki/File:Sinon_GGO.png
+- sinon_2.webp: Sinon's ALO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Sinon%27s_ALO_Avatar_Full_Body.png
+- sinon_3.webp: Sinon Solus UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Sinon_Solus_UW_Full_Body.png
+- sinon_4.webp: Vol 23 - 045.png · https://swordartonline.fandom.com/wiki/File:Vol_23_-_045.png
+- sinon_5.webp: Asada Shino's Real Life Appearance Full Body.png · https://swordartonline.fandom.com/wiki/File:Asada_Shino%27s_Real_Life_Appearance_Full_Body.png
+- sinon_6.webp: Shino.png · https://swordartonline.fandom.com/wiki/File:Shino.png
+- sinon_7.webp: Ordinal Scale Sinon.png · https://swordartonline.fandom.com/wiki/File:Ordinal_Scale_Sinon.png
+- silica_0.webp: Silica's SAO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Silica%27s_SAO_Avatar_Full_Body.png
+- silica_1.webp: Silica SAO.png · https://swordartonline.fandom.com/wiki/File:Silica_SAO.png
+- silica_2.webp: Silica ALO.png · https://swordartonline.fandom.com/wiki/File:Silica_ALO.png
+- silica_3.webp: Ordinal Scale Silica.png · https://swordartonline.fandom.com/wiki/File:Ordinal_Scale_Silica.png
+- silica_4.webp: Keiko.png · https://swordartonline.fandom.com/wiki/File:Keiko.png
+- lisbeth_0.webp: Lisbeth's SAO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Lisbeth%27s_SAO_Avatar_Full_Body.png
+- lisbeth_1.webp: Lisbeth's ALO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Lisbeth%27s_ALO_Avatar_Full_Body.png
+- lisbeth_2.webp: Lisbeth ALO.png · https://swordartonline.fandom.com/wiki/File:Lisbeth_ALO.png
+- lisbeth_3.webp: Ordinal Scale Lisbeth.png · https://swordartonline.fandom.com/wiki/File:Ordinal_Scale_Lisbeth.png
+- lisbeth_4.webp: Rika.png · https://swordartonline.fandom.com/wiki/File:Rika.png
+- klein_0.webp: Klein's SAO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Klein%27s_SAO_Avatar_Full_Body.png
+- klein_1.webp: Klein's Original SAO Avatar.png · https://swordartonline.fandom.com/wiki/File:Klein%27s_Original_SAO_Avatar.png
+- klein_2.webp: Klein ALO.png · https://swordartonline.fandom.com/wiki/File:Klein_ALO.png
+- klein_3.webp: Ordinal Scale Klein.png · https://swordartonline.fandom.com/wiki/File:Ordinal_Scale_Klein.png
+- klein_4.webp: Klein-RL.png · https://swordartonline.fandom.com/wiki/File:Klein-RL.png
+- agil_0.webp: Agil's SAO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Agil%27s_SAO_Avatar_Full_Body.png
+- agil_1.webp: Agil's ALO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Agil%27s_ALO_Avatar_Full_Body.png
+- agil_2.webp: Andrew Gilbert Mills - Full Body.png · https://swordartonline.fandom.com/wiki/File:Andrew_Gilbert_Mills_-_Full_Body.png
+- agil_3.webp: Real life Agil.png · https://swordartonline.fandom.com/wiki/File:Real_life_Agil.png
+- alice_0.webp: Child Alice UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Child_Alice_UW_Full_Body.png
+- alice_1.webp: Alice Synthesis Thirty UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Alice_Synthesis_Thirty_UW_Full_Body.png
+- alice_2.webp: Alice Synthesis Thirty Rulid UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Alice_Synthesis_Thirty_Rulid_UW_Full_Body.png
+- alice_3.webp: Alice UR.png · https://swordartonline.fandom.com/wiki/File:Alice_UR.png
+- alice_4.webp: Alice Press Conference.png  · https://swordartonline.fandom.com/wiki/File:Alice_Press_Conference.png_
+- eugeo_0.webp: Eugeo UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Eugeo_UW_Full_Body.png
+- eugeo_1.webp: Eugeo Valet UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Eugeo_Valet_UW_Full_Body.png
+- eugeo_2.webp: Eugeo Elite Disciple UW Full Body.png · https://swordartonline.fandom.com/wiki/File:Eugeo_Elite_Disciple_UW_Full_Body.png
+- eugeo_3.webp: Eugeo Synthesis Thirty-two Full Body.png · https://swordartonline.fandom.com/wiki/File:Eugeo_Synthesis_Thirty-two_Full_Body.png
+- eugeo_4.webp: Eugeo.png · https://swordartonline.fandom.com/wiki/File:Eugeo.png
+- yuuki_0.webp: Yuuki's ALO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Yuuki%27s_ALO_Avatar_Full_Body.png
+- yuuki_1.webp: Yuuki.png · https://swordartonline.fandom.com/wiki/File:Yuuki.png
+- yuuki_2.webp: Yuuki SereGa.png · https://swordartonline.fandom.com/wiki/File:Yuuki_SereGa.png
+- yuuki_3.webp: Yuuki Asuka Empire.png · https://swordartonline.fandom.com/wiki/File:Yuuki_Asuka_Empire.png
+- yuuki_4.webp: Konno Yuuki.png · https://swordartonline.fandom.com/wiki/File:Konno_Yuuki.png
+- kizmel_0.webp: Kizmel.png · https://swordartonline.fandom.com/wiki/File:Kizmel.png
+- argo_0.webp: Argo.png · https://swordartonline.fandom.com/wiki/File:Argo.png
+- argo_1.webp: Hosaka Tomo.png · https://swordartonline.fandom.com/wiki/File:Hosaka_Tomo.png
+- heathcliff_0.webp: Heathcliff.png · https://swordartonline.fandom.com/wiki/File:Heathcliff.png
+- heathcliff_1.webp: Heathcliff Full Body Concept Art Design Works Page 58.png · https://swordartonline.fandom.com/wiki/File:Heathcliff_Full_Body_Concept_Art_Design_Works_Page_58.png
+- heathcliff_2.webp: Kayaba 1.png · https://swordartonline.fandom.com/wiki/File:Kayaba_1.png
+- heathcliff_3.webp: Kayaba Full Body.png · https://swordartonline.fandom.com/wiki/File:Kayaba_Full_Body.png
+- sachi_0.webp: Sachi's SAO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Sachi%27s_SAO_Avatar_Full_Body.png
+- sachi_1.webp: Sachi.png · https://swordartonline.fandom.com/wiki/File:Sachi.png
+- blackcats_0.webp: Tetsuo.png · https://swordartonline.fandom.com/wiki/File:Tetsuo.png
+- blackcats_1.webp: Sasamaru.png · https://swordartonline.fandom.com/wiki/File:Sasamaru.png
+- blackcats_2.webp: Ducker.png · https://swordartonline.fandom.com/wiki/File:Ducker.png
+- legendbraves_0.webp: Orlando.png · https://swordartonline.fandom.com/wiki/File:Orlando.png
+- legendbraves_1.webp: Beowulf.png · https://swordartonline.fandom.com/wiki/File:Beowulf.png
+- legendbraves_2.webp: Cuchulainn.png · https://swordartonline.fandom.com/wiki/File:Cuchulainn.png
+- poh_0.webp: PoH SAO.png · https://swordartonline.fandom.com/wiki/File:PoH_SAO.png
+- poh_1.webp: Vassago Casals PA.png · https://swordartonline.fandom.com/wiki/File:Vassago_Casals_PA.png
+- poh_2.webp: Vassago Casals.png · https://swordartonline.fandom.com/wiki/File:Vassago_Casals.png
+- poh_3.webp: PoH GGO.png · https://swordartonline.fandom.com/wiki/File:PoH_GGO.png
+- xaxa_0.webp: XaXa.png · https://swordartonline.fandom.com/wiki/File:XaXa.png
+- xaxa_1.webp: Sterben.png · https://swordartonline.fandom.com/wiki/File:Sterben.png
+- johnnyblack_0.webp: Johnny Black LN.png · https://swordartonline.fandom.com/wiki/File:Johnny_Black_LN.png
+- johnnyblack_1.webp: Atsushi calling himself the last Laughing Coffin member.png · https://swordartonline.fandom.com/wiki/File:Atsushi_calling_himself_the_last_Laughing_Coffin_member.png
+- nautilus_0.webp: Nautilus SAO.png · https://swordartonline.fandom.com/wiki/File:Nautilus_SAO.png
+- nautilus_1.webp: Eiji OS.png · https://swordartonline.fandom.com/wiki/File:Eiji_OS.png
+- nautilus_2.webp: Nochizawa Eiji.png · https://swordartonline.fandom.com/wiki/File:Nochizawa_Eiji.png
+- yunaaincrad_0.webp: Yuna SAO.png · https://swordartonline.fandom.com/wiki/File:Yuna_SAO.png
+- yunaaincrad_1.webp: Shigemura Yuuna.png · https://swordartonline.fandom.com/wiki/File:Shigemura_Yuuna.png
+- caynzyolko_0.webp: Yolko.png · https://swordartonline.fandom.com/wiki/File:Yolko.png
+- caynzyolko_1.webp: Caynz.png · https://swordartonline.fandom.com/wiki/File:Caynz.png
+- mito_0.webp: Mito's Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Mito%27s_Avatar_Full_Body.png
+- mito_1.webp: Mito's Floor 5 Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Mito%27s_Floor_5_Avatar_Full_Body.png
+- mito_2.webp: Mito.png · https://swordartonline.fandom.com/wiki/File:Mito.png
+- mito_3.webp: Mito's beta testing Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Mito%27s_beta_testing_Avatar_Full_Body.png
+- mito_4.webp: Tozawa Misumi's Real Life Appearance Full Body.png · https://swordartonline.fandom.com/wiki/File:Tozawa_Misumi%27s_Real_Life_Appearance_Full_Body.png
+- mito_5.webp: Tozawa Misumi.png · https://swordartonline.fandom.com/wiki/File:Tozawa_Misumi.png
+- sakuya_0.webp: Sakuya.png · https://swordartonline.fandom.com/wiki/File:Sakuya.png
+- sakuya_1.webp: Sakuya Full Body.png · https://swordartonline.fandom.com/wiki/File:Sakuya_Full_Body.png
+- aliciarue_0.webp: Alicia Rue.png · https://swordartonline.fandom.com/wiki/File:Alicia_Rue.png
+- recon_0.webp: Recon.png · https://swordartonline.fandom.com/wiki/File:Recon.png
+- recon_1.webp: Nagata Shinichi.png · https://swordartonline.fandom.com/wiki/File:Nagata_Shinichi.png
+- oberon_0.webp: Oberon.png · https://swordartonline.fandom.com/wiki/File:Oberon.png
+- oberon_1.webp: Sugou Nobuyuki.png · https://swordartonline.fandom.com/wiki/File:Sugou_Nobuyuki.png
+- oberon_2.webp: Sugou Nobuyuki Full Body.png · https://swordartonline.fandom.com/wiki/File:Sugou_Nobuyuki_Full_Body.png
+- siune_0.webp: Siune.png · https://swordartonline.fandom.com/wiki/File:Siune.png
+- siune_1.webp: An Si-eun.png · https://swordartonline.fandom.com/wiki/File:An_Si-eun.png
+- ran_0.webp: Ran SereGa.png · https://swordartonline.fandom.com/wiki/File:Ran_SereGa.png
+- ran_1.webp: Ran Asuka Empire.png · https://swordartonline.fandom.com/wiki/File:Ran_Asuka_Empire.png
+- ran_2.webp: Konno Aiko.png · https://swordartonline.fandom.com/wiki/File:Konno_Aiko.png
+- merida_0.webp: Merida Serene Garden.png · https://swordartonline.fandom.com/wiki/File:Merida_Serene_Garden.png
+- merida_1.webp: Merida Asuka Empire.png · https://swordartonline.fandom.com/wiki/File:Merida_Asuka_Empire.png
+- merida_2.webp: Merida RL.png · https://swordartonline.fandom.com/wiki/File:Merida_RL.png
+- kikuoka_0.webp: Kikuoka Seijirou Full Body.png · https://swordartonline.fandom.com/wiki/File:Kikuoka_Seijirou_Full_Body.png
+- kikuoka_1.webp: Kikuoka1.png · https://swordartonline.fandom.com/wiki/File:Kikuoka1.png
+- kikuoka_2.webp: Chrysheight ALO.png · https://swordartonline.fandom.com/wiki/File:Chrysheight_ALO.png
+- rinko_0.webp: Koujiro Rinko Full Body.png · https://swordartonline.fandom.com/wiki/File:Koujiro_Rinko_Full_Body.png
+- rinko_1.webp: Koujiro Rinko.png · https://swordartonline.fandom.com/wiki/File:Koujiro_Rinko.png
+- higa_0.webp: Higa Takeru Full Body.png · https://swordartonline.fandom.com/wiki/File:Higa_Takeru_Full_Body.png
+- higa_1.webp: Takeru Higa.png · https://swordartonline.fandom.com/wiki/File:Takeru_Higa.png
+- gabriel_0.webp: Vector.png · https://swordartonline.fandom.com/wiki/File:Vector.png
+- gabriel_1.webp: Subtilizer.png · https://swordartonline.fandom.com/wiki/File:Subtilizer.png
+- gabriel_2.webp: Gabriel Miller.png · https://swordartonline.fandom.com/wiki/File:Gabriel_Miller.png
+- critter_0.webp: Critter Full Body.png · https://swordartonline.fandom.com/wiki/File:Critter_Full_Body.png
+- critter_1.webp: Critter.png · https://swordartonline.fandom.com/wiki/File:Critter.png
+- kyouji_0.webp: Spiegel.png · https://swordartonline.fandom.com/wiki/File:Spiegel.png
+- kyouji_1.webp: Shinkawa Kyouji.png · https://swordartonline.fandom.com/wiki/File:Shinkawa_Kyouji.png
+- xexeed_0.webp: XeXeeD.png · https://swordartonline.fandom.com/wiki/File:XeXeeD.png
+- pistolgirls_0.webp: Endou.png · https://swordartonline.fandom.com/wiki/File:Endou.png
+- sachie_0.webp: Oosawa Sachie.png · https://swordartonline.fandom.com/wiki/File:Oosawa_Sachie.png
+- sachie_1.webp: Oosawa Mizue.png · https://swordartonline.fandom.com/wiki/File:Oosawa_Mizue.png
+- selka_0.webp: Selka Zuberg Full Body.png · https://swordartonline.fandom.com/wiki/File:Selka_Zuberg_Full_Body.png
+- selka_1.webp: Selka Zuberg Older Full Body.png · https://swordartonline.fandom.com/wiki/File:Selka_Zuberg_Older_Full_Body.png
+- selka_2.webp: Selka Zuberg.png · https://swordartonline.fandom.com/wiki/File:Selka_Zuberg.png
+- volo_0.webp: Volo Levantein.png · https://swordartonline.fandom.com/wiki/File:Volo_Levantein.png
+- raios_0.webp: Raios.png · https://swordartonline.fandom.com/wiki/File:Raios.png
+- ronye_0.webp: Ronye Arabel Full Body.png · https://swordartonline.fandom.com/wiki/File:Ronye_Arabel_Full_Body.png
+- ronye_1.webp: Ronye Arabel Guardian Full Body.png · https://swordartonline.fandom.com/wiki/File:Ronye_Arabel_Guardian_Full_Body.png
+- ronye_2.webp: Ronye.png · https://swordartonline.fandom.com/wiki/File:Ronye.png
+- tiese_0.webp: Tiese Shtolienen Full Body.png · https://swordartonline.fandom.com/wiki/File:Tiese_Shtolienen_Full_Body.png
+- tiese_1.webp: Tiese Shtolienen Guardian Full Body.png · https://swordartonline.fandom.com/wiki/File:Tiese_Shtolienen_Guardian_Full_Body.png
+- tiese_2.webp: Tiese.png · https://swordartonline.fandom.com/wiki/File:Tiese.png
+- sortiliena_0.webp: Sortiliena Serlut.png · https://swordartonline.fandom.com/wiki/File:Sortiliena_Serlut.png
+- sortiliena_1.webp: Sortiliena Serlut Guardian Full Body.png · https://swordartonline.fandom.com/wiki/File:Sortiliena_Serlut_Guardian_Full_Body.png
+- cardinal_0.webp: Cardinal Full Body.png · https://swordartonline.fandom.com/wiki/File:Cardinal_Full_Body.png
+- cardinal_1.webp: Cardinal.png · https://swordartonline.fandom.com/wiki/File:Cardinal.png
+- administrator_0.webp: Quinella Full Body.png · https://swordartonline.fandom.com/wiki/File:Quinella_Full_Body.png
+- fizel_0.webp: Fizel Synthesis Twenty-nine Full Body.png · https://swordartonline.fandom.com/wiki/File:Fizel_Synthesis_Twenty-nine_Full_Body.png
+- fizel_1.webp: Linel Synthesis Twenty-eight Full Body.png · https://swordartonline.fandom.com/wiki/File:Linel_Synthesis_Twenty-eight_Full_Body.png
+- fizel_2.webp: Fizel.png · https://swordartonline.fandom.com/wiki/File:Fizel.png
+- fizel_3.webp: Linel.png · https://swordartonline.fandom.com/wiki/File:Linel.png
+- eldrie_0.webp: Eldrie Synthesis Thirty-one Full Body.png · https://swordartonline.fandom.com/wiki/File:Eldrie_Synthesis_Thirty-one_Full_Body.png
+- eldrie_1.webp: Eldrie Woolsburg.png · https://swordartonline.fandom.com/wiki/File:Eldrie_Woolsburg.png
+- deusolbert_0.webp: Deusolbert Synthesis Seven Full Body.png · https://swordartonline.fandom.com/wiki/File:Deusolbert_Synthesis_Seven_Full_Body.png
+- deusolbert_1.webp: Deusolbert Synthesis Seven.png · https://swordartonline.fandom.com/wiki/File:Deusolbert_Synthesis_Seven.png
+- fanatio_0.webp: Fanatio Synthesis Two Full Body.png · https://swordartonline.fandom.com/wiki/File:Fanatio_Synthesis_Two_Full_Body.png
+- fanatio_1.webp: Fanatio.png · https://swordartonline.fandom.com/wiki/File:Fanatio.png
+- fourblades_0.webp: Dakira.png · https://swordartonline.fandom.com/wiki/File:Dakira.png
+- bercouli_0.webp: Bercouli Synthesis One Full Body.png · https://swordartonline.fandom.com/wiki/File:Bercouli_Synthesis_One_Full_Body.png
+- bercouli_1.webp: Bercouli.png · https://swordartonline.fandom.com/wiki/File:Bercouli.png
+- sheyta_0.webp: Scheta Synthesis Twelve Full Body.png · https://swordartonline.fandom.com/wiki/File:Scheta_Synthesis_Twelve_Full_Body.png
+- sheyta_1.webp: Scheta.png · https://swordartonline.fandom.com/wiki/File:Scheta.png
+- sheyta_2.webp: Scheta feeding Leazetta Moon Cradle UB.png · https://swordartonline.fandom.com/wiki/File:Scheta_feeding_Leazetta_Moon_Cradle_UB.png
+- renly_0.webp: Renly Full Body Concept Art.png · https://swordartonline.fandom.com/wiki/File:Renly_Full_Body_Concept_Art.png
+- renly_1.webp: Renly.png · https://swordartonline.fandom.com/wiki/File:Renly.png
+- entokia_0.webp: Entokia Synthesis Eighteen.png · https://swordartonline.fandom.com/wiki/File:Entokia_Synthesis_Eighteen.png
+- entokia_1.webp: Nergius Synthesis Sixteen.png · https://swordartonline.fandom.com/wiki/File:Nergius_Synthesis_Sixteen.png
+- airy_0.webp: Vol 12 - 289.png · https://swordartonline.fandom.com/wiki/File:Vol_12_-_289.png
+- iskahn_0.webp: Iskahn Full Body.png · https://swordartonline.fandom.com/wiki/File:Iskahn_Full_Body.png
+- iskahn_1.webp: Iskahn.png · https://swordartonline.fandom.com/wiki/File:Iskahn.png
+- shasta_0.webp: Vixur Ul Shasta.png · https://swordartonline.fandom.com/wiki/File:Vixur_Ul_Shasta.png
+- lipia_0.webp: Lipia Zancale.png · https://swordartonline.fandom.com/wiki/File:Lipia_Zancale.png
+- rengil_0.webp: Furgr.png · https://swordartonline.fandom.com/wiki/File:Furgr.png
+- rengil_1.webp: Dakira Synthesis Twenty-two protecting Fanatio Synthesis Two from Sigurosig's rampage - S3E30.png · https://swordartonline.fandom.com/wiki/File:Dakira_Synthesis_Twenty-two_protecting_Fanatio_Synthesis_Two_from_Sigurosig%27s_rampage_-_S3E30.png
+- oroi_0.webp: Oroi holding a bloodied dagger Moon Cradle UB.png · https://swordartonline.fandom.com/wiki/File:Oroi_holding_a_bloodied_dagger_Moon_Cradle_UB.png
+- eolyne_0.webp: Eolyne Herlentz.png · https://swordartonline.fandom.com/wiki/File:Eolyne_Herlentz.png
+- stica_0.webp: Vol 24 - 258 - Stica.png · https://swordartonline.fandom.com/wiki/File:Vol_24_-_258_-_Stica.png
+- stica_1.webp: Vol 24 - 258 - Laurannei.png · https://swordartonline.fandom.com/wiki/File:Vol_24_-_258_-_Laurannei.png
+- istar_0.webp: Vol 26 - 004-005.png · https://swordartonline.fandom.com/wiki/File:Vol_26_-_004-005.png
+- mutasina_0.webp: Vol 24 - 123.png · https://swordartonline.fandom.com/wiki/File:Vol_24_-_123.png
+- mutasina_1.webp: Vol 28 - 271.png · https://swordartonline.fandom.com/wiki/File:Vol_28_-_271.png
+- mutasina_2.webp: Vol 21 - 285.png · https://swordartonline.fandom.com/wiki/File:Vol_21_-_285.png
+- llenn_0.webp: LLENN's GGO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:LLENN%27s_GGO_Avatar_Full_Body.png
+- llenn_1.webp: LLENN.png · https://swordartonline.fandom.com/wiki/File:LLENN.png
+- llenn_2.webp: Kohiruimaki Karen.png · https://swordartonline.fandom.com/wiki/File:Kohiruimaki_Karen.png
+- pitohui_0.webp: Pitohui's GGO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Pitohui%27s_GGO_Avatar_Full_Body.png
+- pitohui_1.webp: Pitohui.png · https://swordartonline.fandom.com/wiki/File:Pitohui.png
+- pitohui_2.webp: Kanzaki Elsa.png · https://swordartonline.fandom.com/wiki/File:Kanzaki_Elsa.png
+- em_0.webp: M Anime Character Design.png · https://swordartonline.fandom.com/wiki/File:M_Anime_Character_Design.png
+- em_1.webp: M.png · https://swordartonline.fandom.com/wiki/File:M.png
+- em_2.webp: Asougi Goushi.png · https://swordartonline.fandom.com/wiki/File:Asougi_Goushi.png
+- fukaziroh_0.webp: Fukaziroh's GGO Avatar Full Body.png · https://swordartonline.fandom.com/wiki/File:Fukaziroh%27s_GGO_Avatar_Full_Body.png
+- fukaziroh_1.webp: Fukaziroh.png · https://swordartonline.fandom.com/wiki/File:Fukaziroh.png
+- fukaziroh_2.webp: Gun Gale Online Vol 02 - 052.png · https://swordartonline.fandom.com/wiki/File:Gun_Gale_Online_Vol_02_-_052.png
+- shirley_0.webp: Shirley Fatal Bullet character design.png · https://swordartonline.fandom.com/wiki/File:Shirley_Fatal_Bullet_character_design.png
+- shirley_1.webp: Shirley.png · https://swordartonline.fandom.com/wiki/File:Shirley.png
+- clarence_0.webp: Clarence Fatal Bullet character design.png · https://swordartonline.fandom.com/wiki/File:Clarence_Fatal_Bullet_character_design.png
+- boss_0.webp: Eva GGO.png · https://swordartonline.fandom.com/wiki/File:Eva_GGO.png
+- boss_1.webp: Nitobe Saki.png · https://swordartonline.fandom.com/wiki/File:Nitobe_Saki.png
+- shinc_0.webp: SHINC.png · https://swordartonline.fandom.com/wiki/File:SHINC.png
+- shinc_1.webp: Anna GGO.png · https://swordartonline.fandom.com/wiki/File:Anna_GGO.png
+- shinc_2.webp: Tanya GGO.png · https://swordartonline.fandom.com/wiki/File:Tanya_GGO.png
+- shinc_3.webp: Sophie GGO.png · https://swordartonline.fandom.com/wiki/File:Sophie_GGO.png
+- david_0.webp: MMTM.png · https://swordartonline.fandom.com/wiki/File:MMTM.png
+- zemal_0.webp: ZEMAL.png · https://swordartonline.fandom.com/wiki/File:ZEMAL.png
+- ts_0.webp: Ishiguti Juu's T-S illustration for AGGO episode 1 reair (2018 summer).png · https://swordartonline.fandom.com/wiki/File:Ishiguti_Juu%27s_T-S_illustration_for_AGGO_episode_1_reair_%282018_summer%29.png
+- nayuta_0.webp: Clovers Regret page 2 crop Nayuta.png · https://swordartonline.fandom.com/wiki/File:Clovers_Regret_page_2_crop_Nayuta.png
+- nayuta_1.webp: Clovers Regret page 3 crop Yurina.png · https://swordartonline.fandom.com/wiki/File:Clovers_Regret_page_3_crop_Yurina.png
+- koyomi_0.webp: Clovers Regret - 002 - Koyomi.png · https://swordartonline.fandom.com/wiki/File:Clovers_Regret_-_002_-_Koyomi.png
+- klever_0.webp: Clovers Regret 3 - 002 - Klever.png · https://swordartonline.fandom.com/wiki/File:Clovers_Regret_3_-_002_-_Klever.png
+- klever_1.webp: Clovers Regret - 003 - Kaisei.png · https://swordartonline.fandom.com/wiki/File:Clovers_Regret_-_003_-_Kaisei.png
+- yanagi_0.webp: Clovers Regret - 004 - Yanagi.png · https://swordartonline.fandom.com/wiki/File:Clovers_Regret_-_004_-_Yanagi.png
+- mahiro_0.webp: Clover's Regret 2 - 004 Kirihara Mahiro.png · https://swordartonline.fandom.com/wiki/File:Clover%27s_Regret_2_-_004_Kirihara_Mahiro.png
+- deckbearers_0.webp: Joe.png · https://swordartonline.fandom.com/wiki/File:Joe.png
+- philia_0.webp: LS Philia in flight.png · https://swordartonline.fandom.com/wiki/File:LS_Philia_in_flight.png
+- philia_1.webp: Philia FB.png · https://swordartonline.fandom.com/wiki/File:Philia_FB.png
+- philia_2.webp: Kotone HF.png · https://swordartonline.fandom.com/wiki/File:Kotone_HF.png
+- premiere_0.webp: Premiere.png · https://swordartonline.fandom.com/wiki/File:Premiere.png
+- premiere_1.webp: Tia.png · https://swordartonline.fandom.com/wiki/File:Tia.png
+- seven_0.webp: Lost Song Seven.png · https://swordartonline.fandom.com/wiki/File:Lost_Song_Seven.png
+- seven_1.webp: Karatachi Nijika.png · https://swordartonline.fandom.com/wiki/File:Karatachi_Nijika.png
+- strea_0.webp: Strea.png · https://swordartonline.fandom.com/wiki/File:Strea.png
+- strea_1.webp: Lost Song Strea holding sword.png · https://swordartonline.fandom.com/wiki/File:Lost_Song_Strea_holding_sword.png
+- koharu_0.webp: Koharu.png · https://swordartonline.fandom.com/wiki/File:Koharu.png
+- medina_0.webp: Medina Orthinanos.png · https://swordartonline.fandom.com/wiki/File:Medina_Orthinanos.png
+- lux_0.webp: Hiyori RL.png · https://swordartonline.fandom.com/wiki/File:Hiyori_RL.png
+- kureha_0.webp: Kureha in SBC Glocken.png · https://swordartonline.fandom.com/wiki/File:Kureha_in_SBC_Glocken.png
+- yofilis_0.webp: Progressive Vol 3 - 366.png · https://swordartonline.fandom.com/wiki/File:Progressive_Vol_3_-_366.png
+- nori_0.webp: Nori.png · https://swordartonline.fandom.com/wiki/File:Nori.png
+- jun_0.webp: Jun.png · https://swordartonline.fandom.com/wiki/File:Jun.png
+- ashley_0.webp: Ashley Curable Pain.png · https://swordartonline.fandom.com/wiki/File:Ashley_Curable_Pain.png
+- aki_0.webp: Nurse Aki.png · https://swordartonline.fandom.com/wiki/File:Nurse_Aki.png
+- shigemura_0.webp: Shigemura Tetsuhiro.png · https://swordartonline.fandom.com/wiki/File:Shigemura_Tetsuhiro.png
+- keita_0.webp: keita.png · https://swordartonline.fandom.com/wiki/File:keita.png
+- diavel_0.webp: Diabel.png · https://swordartonline.fandom.com/wiki/File:Diabel.png
+- kibaou_0.webp: Kibaou.png · https://swordartonline.fandom.com/wiki/File:Kibaou.png
+- lind_0.webp: Lind.png · https://swordartonline.fandom.com/wiki/File:Lind.png
+- shivata_0.webp: Shivata in Episode 3.png · https://swordartonline.fandom.com/wiki/File:Shivata_in_Episode_3.png
+- liten_0.webp: Liten.png · https://swordartonline.fandom.com/wiki/File:Liten.png
+- nezha_0.webp: Nezha.png · https://swordartonline.fandom.com/wiki/File:Nezha.png
+- morte_0.webp: Morte SAO.png · https://swordartonline.fandom.com/wiki/File:Morte_SAO.png
+- kuradeel_0.webp: Kuradeel.png · https://swordartonline.fandom.com/wiki/File:Kuradeel.png
+- godfree_0.webp: Godfree.png · https://swordartonline.fandom.com/wiki/File:Godfree.png
+- daizen_0.webp: Daizen.png · https://swordartonline.fandom.com/wiki/File:Daizen.png
+- yunaidol_0.webp: YUNA.png · https://swordartonline.fandom.com/wiki/File:YUNA.png
+- silverflags_0.webp: Rosalia.png · https://swordartonline.fandom.com/wiki/File:Rosalia.png
+- goldenapple_0.webp: Griselda.png · https://swordartonline.fandom.com/wiki/File:Griselda.png
+- grimlock_0.webp: Grimlock.png · https://swordartonline.fandom.com/wiki/File:Grimlock.png
+- schmitt_0.webp: Schmitt.png · https://swordartonline.fandom.com/wiki/File:Schmitt.png
+- thinker_0.webp: Thinker.png · https://swordartonline.fandom.com/wiki/File:Thinker.png
+- yulier_0.webp: Yulier Close Up.png · https://swordartonline.fandom.com/wiki/File:Yulier_Close_Up.png
+- sasha_0.webp: Sasha Close Up.png · https://swordartonline.fandom.com/wiki/File:Sasha_Close_Up.png
+- kobatz_0.webp: Kobatz.png · https://swordartonline.fandom.com/wiki/File:Kobatz.png
+- nishida_0.webp: Nishida Profile Pic.png · https://swordartonline.fandom.com/wiki/File:Nishida_Profile_Pic.png
+- coper_0.webp: Coper.png · https://swordartonline.fandom.com/wiki/File:Coper.png
+- eugene_0.webp: Eugene.png · https://swordartonline.fandom.com/wiki/File:Eugene.png
+- sigurd_0.webp: Sigurd.png · https://swordartonline.fandom.com/wiki/File:Sigurd.png
+- kagemune_0.webp: Kagemune.png · https://swordartonline.fandom.com/wiki/File:Kagemune.png
+- tecchi_0.webp: Tecchi.png · https://swordartonline.fandom.com/wiki/File:Tecchi.png
+- talken_0.webp: Talken.png · https://swordartonline.fandom.com/wiki/File:Talken.png
+- kurahashi_0.webp: Kurahashi.png · https://swordartonline.fandom.com/wiki/File:Kurahashi.png
+- kyouko_0.webp: Kyouko Yuuki.png · https://swordartonline.fandom.com/wiki/File:Kyouko_Yuuki.png
+- shouzou_0.webp: Yuuki Shouzou.png · https://swordartonline.fandom.com/wiki/File:Yuuki_Shouzou.png
+- sada_0.webp: Sada Akiyo.png · https://swordartonline.fandom.com/wiki/File:Sada_Akiyo.png
+- nakanishi_0.webp: Nakanishi.png · https://swordartonline.fandom.com/wiki/File:Nakanishi.png
+- yanai_0.webp: Vol 17 - 207 - Yanai.png · https://swordartonline.fandom.com/wiki/File:Vol_17_-_207_-_Yanai.png
+- dyne_0.webp: Dyne.png · https://swordartonline.fandom.com/wiki/File:Dyne.png
+- behemoth_0.webp: Behemoth.png · https://swordartonline.fandom.com/wiki/File:Behemoth.png
+- yamikaze_0.webp: Yamikaze.png · https://swordartonline.fandom.com/wiki/File:Yamikaze.png
+- palerider_0.webp: Pale Rider.png · https://swordartonline.fandom.com/wiki/File:Pale_Rider.png
+- gasfut_0.webp: Gasupht Schuberg.png · https://swordartonline.fandom.com/wiki/File:Gasupht_Schuberg.png
+- garitta_0.webp: Garitta.png · https://swordartonline.fandom.com/wiki/File:Garitta.png
+- sadore_0.webp: Sadore.png · https://swordartonline.fandom.com/wiki/File:Sadore.png
+- azurica_0.webp: Azurika.png · https://swordartonline.fandom.com/wiki/File:Azurika.png
+- golgorosso_0.webp: Gorgolosso Baltoh design for Alicization anime.png · https://swordartonline.fandom.com/wiki/File:Gorgolosso_Baltoh_design_for_Alicization_anime.png
+- frenica_0.webp: Frenica Szeski.png · https://swordartonline.fandom.com/wiki/File:Frenica_Szeski.png
+- humbert_0.webp: Humbert.png · https://swordartonline.fandom.com/wiki/File:Humbert.png
+- chudelkin_0.webp: Chudelkin.png · https://swordartonline.fandom.com/wiki/File:Chudelkin.png
+
+## Places
+
+- a1.webp: 2nd Floor.png · https://swordartonline.fandom.com/wiki/File:2nd_Floor.png
+- a10.webp: 5th Floor Map.png · https://swordartonline.fandom.com/wiki/File:5th_Floor_Map.png
+- a103.webp: Forest of Wandering.png · https://swordartonline.fandom.com/wiki/File:Forest_of_Wandering.png
+- a104.webp: Floria gate plaza.png · https://swordartonline.fandom.com/wiki/File:Floria_gate_plaza.png
+- a106.webp: Forest Home.png · https://swordartonline.fandom.com/wiki/File:Forest_Home.png
+- a107.webp: 3rd Floor Forest - Progressive manga c30.png · https://swordartonline.fandom.com/wiki/File:3rd_Floor_Forest_-_Progressive_manga_c30.png
+- a11.webp: 6th Floor Map.png · https://swordartonline.fandom.com/wiki/File:6th_Floor_Map.png
+- a115.webp: Vol 9 - 004-005.png · https://swordartonline.fandom.com/wiki/File:Vol_9_-_004-005.png
+- a125.webp: Granzam-manga.png · https://swordartonline.fandom.com/wiki/File:Granzam-manga.png
+- a13.webp: Aincrad.png · https://swordartonline.fandom.com/wiki/File:Aincrad.png
+- a131.webp: Great Void.png · https://swordartonline.fandom.com/wiki/File:Great_Void.png
+- a133.webp: Hidden Dungeon Corridor 2.png · https://swordartonline.fandom.com/wiki/File:Hidden_Dungeon_Corridor_2.png
+- a134.webp: Hill of Memories infobox.png · https://swordartonline.fandom.com/wiki/File:Hill_of_Memories_infobox.png
+- a135.webp: Hill of the Cross info.png · https://swordartonline.fandom.com/wiki/File:Hill_of_the_Cross_info.png
+- a142.webp: Horunka.png · https://swordartonline.fandom.com/wiki/File:Horunka.png
+- a146.webp: Jotunheimr.png · https://swordartonline.fandom.com/wiki/File:Jotunheimr.png
+- a15.webp: Algade.png · https://swordartonline.fandom.com/wiki/File:Algade.png
+- a150.webp: Intercontinental Highway.png · https://swordartonline.fandom.com/wiki/File:Intercontinental_Highway.png
+- a16.webp: Vol 08 - 002-003.png · https://swordartonline.fandom.com/wiki/File:Vol_08_-_002-003.png
+- a17.webp: Agil shop exterior.png · https://swordartonline.fandom.com/wiki/File:Agil_shop_exterior.png
+- a172.webp: Kamdet.png · https://swordartonline.fandom.com/wiki/File:Kamdet.png
+- a18.webp: Alfheim map.png · https://swordartonline.fandom.com/wiki/File:Alfheim_map.png
+- a181.webp: Kirigaya Residence.png · https://swordartonline.fandom.com/wiki/File:Kirigaya_Residence.png
+- a182.webp: Karluin.png · https://swordartonline.fandom.com/wiki/File:Karluin.png
+- a2.webp: 22nd Floor.png · https://swordartonline.fandom.com/wiki/File:22nd_Floor.png
+- a210.webp: Legrue.png · https://swordartonline.fandom.com/wiki/File:Legrue.png
+- a211.webp: Legrue Corridor.png · https://swordartonline.fandom.com/wiki/File:Legrue_Corridor.png
+- a220.webp: Lisbeth's Smith Shop.png · https://swordartonline.fandom.com/wiki/File:Lisbeth%27s_Smith_Shop.png
+- a221.webp: Lisbeth Logo.png · https://swordartonline.fandom.com/wiki/File:Lisbeth_Logo.png
+- a223.webp: Lost Temple.png · https://swordartonline.fandom.com/wiki/File:Lost_Temple.png
+- a227.webp: Marten.png · https://swordartonline.fandom.com/wiki/File:Marten.png
+- a232.webp: Monument of Swordsmen.png · https://swordartonline.fandom.com/wiki/File:Monument_of_Swordsmen.png
+- a233.webp: Monument of life.png · https://swordartonline.fandom.com/wiki/File:Monument_of_life.png
+- a234.webp: Mishe.png · https://swordartonline.fandom.com/wiki/File:Mishe.png
+- a242.webp: Myujen.png · https://swordartonline.fandom.com/wiki/File:Myujen.png
+- a259.webp: Ocean Turtle.png · https://swordartonline.fandom.com/wiki/File:Ocean_Turtle.png
+- a261.webp: Panareze.png · https://swordartonline.fandom.com/wiki/File:Panareze.png
+- a269.webp: Pani manga.png · https://swordartonline.fandom.com/wiki/File:Pani_manga.png
+- a276.webp: Rulid Village.png · https://swordartonline.fandom.com/wiki/File:Rulid_Village.png
+- a282.webp: Ruby Palace full view.png · https://swordartonline.fandom.com/wiki/File:Ruby_Palace_full_view.png
+- a283.webp: Ronbaru teleport gate plaza.png · https://swordartonline.fandom.com/wiki/File:Ronbaru_teleport_gate_plaza.png
+- a286.webp: Rovia.png · https://swordartonline.fandom.com/wiki/File:Rovia.png
+- a289.webp: SAO survivor school.png · https://swordartonline.fandom.com/wiki/File:SAO_survivor_school.png
+- a29.webp: Alne.png · https://swordartonline.fandom.com/wiki/File:Alne.png
+- a3.webp: 27th floor mountains.png · https://swordartonline.fandom.com/wiki/File:27th_floor_mountains.png
+- a303.webp: Salemburg at night.png · https://swordartonline.fandom.com/wiki/File:Salemburg_at_night.png
+- a338.webp: Swilvane.png · https://swordartonline.fandom.com/wiki/File:Swilvane.png
+- a339.webp: Sunshine Forest.png · https://swordartonline.fandom.com/wiki/File:Sunshine_Forest.png
+- a34.webp: Ancient Forest.png · https://swordartonline.fandom.com/wiki/File:Ancient_Forest.png
+- a340.webp: Swordcraft Academy in Centoria - S3E07.png · https://swordartonline.fandom.com/wiki/File:Swordcraft_Academy_in_Centoria_-_S3E07.png
+- a343.webp: Teleport Gate.png · https://swordartonline.fandom.com/wiki/File:Teleport_Gate.png
+- a345.webp: Taft.png · https://swordartonline.fandom.com/wiki/File:Taft.png
+- a355.webp: Town of Beginnings.png · https://swordartonline.fandom.com/wiki/File:Town_of_Beginnings.png
+- a358.webp: Tolbana.png · https://swordartonline.fandom.com/wiki/File:Tolbana.png
+- a362.webp: Thrymheimr.png · https://swordartonline.fandom.com/wiki/File:Thrymheimr.png
+- a369.webp: Underworld map.png · https://swordartonline.fandom.com/wiki/File:Underworld_map.png
+- a372.webp: Undersea temple.png · https://swordartonline.fandom.com/wiki/File:Undersea_temple.png
+- a381.webp: Urbus.png · https://swordartonline.fandom.com/wiki/File:Urbus.png
+- a384.webp: Floating city map.png · https://swordartonline.fandom.com/wiki/File:Floating_city_map.png
+- a387.webp: Worldtree.png · https://swordartonline.fandom.com/wiki/File:Worldtree.png
+- a389.webp: West Mountain.png · https://swordartonline.fandom.com/wiki/File:West_Mountain.png
+- a390.webp: Wolf Plains Info.png · https://swordartonline.fandom.com/wiki/File:Wolf_Plains_Info.png
+- a392.webp: Weathercock Pavilion.png · https://swordartonline.fandom.com/wiki/File:Weathercock_Pavilion.png
+- a393.webp: Wasteland Crossroads.png · https://swordartonline.fandom.com/wiki/File:Wasteland_Crossroads.png
+- a4.webp: 24th Floor.png · https://swordartonline.fandom.com/wiki/File:24th_Floor.png
+- a401.webp: Yggdrasil City.png · https://swordartonline.fandom.com/wiki/File:Yggdrasil_City.png
+- a418.webp: Zakkaria.png · https://swordartonline.fandom.com/wiki/File:Zakkaria.png
+- a419.webp: Zumfut.png · https://swordartonline.fandom.com/wiki/File:Zumfut.png
+- a5.webp: Hill of Memories 2.png · https://swordartonline.fandom.com/wiki/File:Hill_of_Memories_2.png
+- a57.webp: Black Iron Castle.png · https://swordartonline.fandom.com/wiki/File:Black_Iron_Castle.png
+- a6.webp: 55th Floor.png · https://swordartonline.fandom.com/wiki/File:55th_Floor.png
+- a60.webp: Butterfly Valley.png · https://swordartonline.fandom.com/wiki/File:Butterfly_Valley.png
+- a64.webp: Centoria.png · https://swordartonline.fandom.com/wiki/File:Centoria.png
+- a69.webp: Collinia.png · https://swordartonline.fandom.com/wiki/File:Collinia.png
+- a7.webp: Selmburg.png · https://swordartonline.fandom.com/wiki/File:Selmburg.png
+- a70.webp: Coral.png · https://swordartonline.fandom.com/wiki/File:Coral.png
+- a73.webp: Danac.png · https://swordartonline.fandom.com/wiki/File:Danac.png
+- a8.webp: 74th Floor.png · https://swordartonline.fandom.com/wiki/File:74th_Floor.png
+- a80.webp: Dicey Cafe.png · https://swordartonline.fandom.com/wiki/File:Dicey_Cafe.png
+- a85.webp: Dungeon.png · https://swordartonline.fandom.com/wiki/File:Dungeon.png
+- a9.webp: 3rd Floor.png · https://swordartonline.fandom.com/wiki/File:3rd_Floor.png
+- x0.webp: SBC Glocken.png · https://swordartonline.fandom.com/wiki/File:SBC_Glocken.png
+- x1.webp: SBC Glocken 1.png · https://swordartonline.fandom.com/wiki/File:SBC_Glocken_1.png
+- x15.webp: Town of Beginnings' church.png · https://swordartonline.fandom.com/wiki/File:Town_of_Beginnings%27_church.png
+- x16.webp: Rulid Village church facade in the morning - S3E03.png · https://swordartonline.fandom.com/wiki/File:Rulid_Village_church_facade_in_the_morning_-_S3E03.png
+- x18.webp: Swordcraft Academy in Centoria - S3E07.png · https://swordartonline.fandom.com/wiki/File:Swordcraft_Academy_in_Centoria_-_S3E07.png
+- x19.webp: View of Cardina from Outer Space - S3E47.png · https://swordartonline.fandom.com/wiki/File:View_of_Cardina_from_Outer_Space_-_S3E47.png
+- x2.webp: SBC Glocken daytime.png · https://swordartonline.fandom.com/wiki/File:SBC_Glocken_daytime.png
+- x20.webp: Yuuki residence.png · https://swordartonline.fandom.com/wiki/File:Yuuki_residence.png
+- x21.webp: Dicey Cafe's exterior.png · https://swordartonline.fandom.com/wiki/File:Dicey_Cafe%27s_exterior.png
+- x22.webp: Dicey Cafe's interior.png · https://swordartonline.fandom.com/wiki/File:Dicey_Cafe%27s_interior.png
+- x23.webp: Salamander territory.png · https://swordartonline.fandom.com/wiki/File:Salamander_territory.png
+- x24.webp: Spriggan capital.png · https://swordartonline.fandom.com/wiki/File:Spriggan_capital.png
+- x25.webp: 22nd Floor lake.png · https://swordartonline.fandom.com/wiki/File:22nd_Floor_lake.png
+- x26.webp: Lake outside of Coral.png · https://swordartonline.fandom.com/wiki/File:Lake_outside_of_Coral.png
+- x27.webp: SAO school garden 1.png · https://swordartonline.fandom.com/wiki/File:SAO_school_garden_1.png
+- x3.webp: SBC Glocken general gun store.png · https://swordartonline.fandom.com/wiki/File:SBC_Glocken_general_gun_store.png
+- x30.webp: YggdrasilCityHome1.png · https://swordartonline.fandom.com/wiki/File:YggdrasilCityHome1.png
+- x31.webp: Kirigaya Residence - dojo.png · https://swordartonline.fandom.com/wiki/File:Kirigaya_Residence_-_dojo.png
+- x32.webp: Wasteland Crossroads - buildings.png · https://swordartonline.fandom.com/wiki/File:Wasteland_Crossroads_-_buildings.png
+- x33.webp: Lindarth castle wall and canal.png · https://swordartonline.fandom.com/wiki/File:Lindarth_castle_wall_and_canal.png
+- x34.webp: 1st Squad Jam Map.png · https://swordartonline.fandom.com/wiki/File:1st_Squad_Jam_Map.png
+- x39.webp: Legrue Corridor's central cave.png · https://swordartonline.fandom.com/wiki/File:Legrue_Corridor%27s_central_cave.png
+- x4.webp: The Governor's Office interior.png · https://swordartonline.fandom.com/wiki/File:The_Governor%27s_Office_interior.png
+- x40.webp: Black Iron Castle.png · https://swordartonline.fandom.com/wiki/File:Black_Iron_Castle.png
+- x41.webp: Butterfly Valley from bird's eye view.png · https://swordartonline.fandom.com/wiki/File:Butterfly_Valley_from_bird%27s_eye_view.png
+- x42.webp: Lily of the Valley Pavillion at daytime.png · https://swordartonline.fandom.com/wiki/File:Lily_of_the_Valley_Pavillion_at_daytime.png
+- x43.webp: Rulid Village and Gigas Cedar in the distance from the End Mountain point of view in S3E01.png · https://swordartonline.fandom.com/wiki/File:Rulid_Village_and_Gigas_Cedar_in_the_distance_from_the_End_Mountain_point_of_view_in_S3E01.png
+- x5.webp: ISL Ragnarok - Lost City in the distance.png · https://swordartonline.fandom.com/wiki/File:ISL_Ragnarok_-_Lost_City_in_the_distance.png
+- x6.webp: ISL Ragnarok - bridge from a distance.png · https://swordartonline.fandom.com/wiki/File:ISL_Ragnarok_-_bridge_from_a_distance.png
+- x7.webp: ISL Ragnarok - Forest.png · https://swordartonline.fandom.com/wiki/File:ISL_Ragnarok_-_Forest.png
+- x8.webp: ISL Ragnarok - desert.png · https://swordartonline.fandom.com/wiki/File:ISL_Ragnarok_-_desert.png
+- x9.webp: Thule Island.png · https://swordartonline.fandom.com/wiki/File:Thule_Island.png
+
+## Monsters
+
+- b0.webp: Lesser Taurus Striker.png · https://swordartonline.fandom.com/wiki/File:Lesser_Taurus_Striker.png
+- b1.webp: Fuscus the Vacant Colossus.png · https://swordartonline.fandom.com/wiki/File:Fuscus_the_Vacant_Colossus.png
+- b10.webp: Aghyellr the Igneous Wyrm.png · https://swordartonline.fandom.com/wiki/File:Aghyellr_the_Igneous_Wyrm.png
+- b11.webp: Geocrawler.png · https://swordartonline.fandom.com/wiki/File:Geocrawler.png
+- b12.webp: Nicholas the Renegade.png · https://swordartonline.fandom.com/wiki/File:Nicholas_the_Renegade.png
+- b13.webp: The Gleam Eyes.png · https://swordartonline.fandom.com/wiki/File:The_Gleam_Eyes.png
+- b14.webp: Skull Reaper's full appearance.png · https://swordartonline.fandom.com/wiki/File:Skull_Reaper%27s_full_appearance.png
+- b15.webp: The Fatal Scythe.png · https://swordartonline.fandom.com/wiki/File:The_Fatal_Scythe.png
+- b16.webp: Wadjet the Flaming Serpent.png · https://swordartonline.fandom.com/wiki/File:Wadjet_the_Flaming_Serpent.png
+- b17.webp: The Four-Armed Giant (anime).png · https://swordartonline.fandom.com/wiki/File:The_Four-Armed_Giant_%28anime%29.png
+- b2.webp: Underworld goblins.png · https://swordartonline.fandom.com/wiki/File:Underworld_goblins.png
+- b3.webp: Mountain goblins transforming into minions Moon Cradle UB.png · https://swordartonline.fandom.com/wiki/File:Mountain_goblins_transforming_into_minions_Moon_Cradle_UB.png
+- b4.webp: White dragon.png · https://swordartonline.fandom.com/wiki/File:White_dragon.png
+- b5.webp: Charlotte fighting the Sword Golem AL.png · https://swordartonline.fandom.com/wiki/File:Charlotte_fighting_the_Sword_Golem_AL.png
+- b6.webp: Nerius the Evil Treant.png · https://swordartonline.fandom.com/wiki/File:Nerius_the_Evil_Treant.png
+- b7.webp: Wythege the Hippocampus.png · https://swordartonline.fandom.com/wiki/File:Wythege_the_Hippocampus.png
+- b8.webp: Fuscus the Vacant Colossus.png · https://swordartonline.fandom.com/wiki/File:Fuscus_the_Vacant_Colossus.png
+- b9.webp: The Irrational Cube.png · https://swordartonline.fandom.com/wiki/File:The_Irrational_Cube.png
+- m101.webp: Feral Warder Chief.png · https://swordartonline.fandom.com/wiki/File:Feral_Warder_Chief.png
+- m108.webp: Frenzy Boar.png · https://swordartonline.fandom.com/wiki/File:Frenzy_Boar.png
+- m119.webp: Giant Venus Fly Trap.png · https://swordartonline.fandom.com/wiki/File:Giant_Venus_Fly_Trap.png
+- m128.webp: Guarduan knight.png · https://swordartonline.fandom.com/wiki/File:Guarduan_knight.png
+- m139.webp: Illfang.png · https://swordartonline.fandom.com/wiki/File:Illfang.png
+- m171.webp: Killer Mantis.png · https://swordartonline.fandom.com/wiki/File:Killer_Mantis.png
+- m199.webp: Kraken the Abyss Lord.png · https://swordartonline.fandom.com/wiki/File:Kraken_the_Abyss_Lord.png
+- m217.webp: Lizardman Lord.png · https://swordartonline.fandom.com/wiki/File:Lizardman_Lord.png
+- m218.webp: Little Nepent.png · https://swordartonline.fandom.com/wiki/File:Little_Nepent.png
+- m229.webp: Magnatherium.png · https://swordartonline.fandom.com/wiki/File:Magnatherium.png
+- m245.webp: Nato the Colonel Taurus.png · https://swordartonline.fandom.com/wiki/File:Nato_the_Colonel_Taurus.png
+- m246.webp: Nephila Regina.png · https://swordartonline.fandom.com/wiki/File:Nephila_Regina.png
+- m260.webp: Orcs.png · https://swordartonline.fandom.com/wiki/File:Orcs.png
+- m271.webp: Ragout Rabbit.png · https://swordartonline.fandom.com/wiki/File:Ragout_Rabbit.png
+- m279.webp: Kobold Sentinel.png · https://swordartonline.fandom.com/wiki/File:Kobold_Sentinel.png
+- m280.webp: Ruin Kobold Trooper.png · https://swordartonline.fandom.com/wiki/File:Ruin_Kobold_Trooper.png
+- m324.webp: Sly Shrewman.png · https://swordartonline.fandom.com/wiki/File:Sly_Shrewman.png
+- m359.webp: Thrym.png · https://swordartonline.fandom.com/wiki/File:Thrym.png
+- m36.webp: An Incarnation of the Radius.png · https://swordartonline.fandom.com/wiki/File:An_Incarnation_of_the_Radius.png
+- m373.webp: Treant Sapling.png · https://swordartonline.fandom.com/wiki/File:Treant_Sapling.png
+- m386.webp: White dragon.png · https://swordartonline.fandom.com/wiki/File:White_dragon.png
+- m388.webp: Wind Wasp.png · https://swordartonline.fandom.com/wiki/File:Wind_Wasp.png
+- m58.webp: Pup.png · https://swordartonline.fandom.com/wiki/File:Pup.png
+- m59.webp: Bullbous Bow.png · https://swordartonline.fandom.com/wiki/File:Bullbous_Bow.png
+- m62.webp: Biceps Archelon.png · https://swordartonline.fandom.com/wiki/File:Biceps_Archelon.png
+- m81.webp: Drunken Ape1.png · https://swordartonline.fandom.com/wiki/File:Drunken_Ape1.png
+- m83.webp: Wolf.png · https://swordartonline.fandom.com/wiki/File:Wolf.png
+- m84.webp: Demonic Servant.png · https://swordartonline.fandom.com/wiki/File:Demonic_Servant.png
+- m96.webp: Evil gods.png · https://swordartonline.fandom.com/wiki/File:Evil_gods.png
+- m97.webp: Evil Glancer.png · https://swordartonline.fandom.com/wiki/File:Evil_Glancer.png
+- m99.webp: Pina.png · https://swordartonline.fandom.com/wiki/File:Pina.png
+- mx10.webp: Scavenger Toad.png · https://swordartonline.fandom.com/wiki/File:Scavenger_Toad.png
+- mx12.webp: Armachthys.png · https://swordartonline.fandom.com/wiki/File:Armachthys.png
+- mx13.webp: Dark Dwarf Miners.png · https://swordartonline.fandom.com/wiki/File:Dark_Dwarf_Miners.png
+- mx14.webp: Mineral Elementals.png · https://swordartonline.fandom.com/wiki/File:Mineral_Elementals.png
+
+## Drawn for this extension
+
+- maps/: aincrad, alfheim, jotunheim, ggo, underworld, unital, asuka, japan
+- places/: s_admin.webp, s_admina.webp, s_alley.webp, s_altar.webp, s_apartment.webp, s_asuka.webp, s_asukacity.webp, s_aurora.webp, s_bar.webp, s_cafe.webp, s_canyon.webp, s_casino.webp, s_catcity.webp, s_cathedral.webp, s_cloudgarden.webp, s_darkland.webp, s_dusk.webp, s_eastgate.webp, s_elfcastle.webp, s_forge.webp, s_ggocastle.webp, s_ggocave.webp, s_ghostcastle.webp, s_hangar.webp, s_hospital.webp, s_icecave.webp, s_lab.webp, s_lake.webp, s_library.webp, s_liner.webp, s_lookout.webp, s_mall.webp, s_mananarena.webp, s_meadow.webp, s_obsidia.webp, s_onsen.webp, s_prison.webp, s_river.webp, s_ruins.webp, s_ruis.webp, s_savanna.webp, s_school.webp, s_snow.webp, s_spiral.webp, s_spring.webp, s_stairs.webp, s_swamp.webp, s_teahouse.webp, s_thorn.webp, s_tier2.webp, s_town.webp, s_train.webp, s_uniel.webp, s_volupta.webp, s_water.webp, s_wreck.webp, s_yofel.webp
