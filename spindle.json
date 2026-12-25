@@ -1,0 +1,12 @@
+{
+  "version": "1.4.0",
+  "name": "SAO Companion",
+  "identifier": "sao_companion",
+  "author": "Izzy",
+  "github": "https://github.com/j01463562-collab/SAO-Companion",
+  "homepage": "https://github.com/j01463562-collab/SAO-Companion",
+  "description": "Bars, map, people and monsters for the Sword Art Online world card.",
+  "permissions": [],
+  "entry_frontend": "dist/frontend.js",
+  "frontend_assets_dir": "."
+}
